@@ -8,6 +8,8 @@ Przypomnienia i grafik pracy na komputerze z Windows i telefonie z Androidem. Za
 
 - **Wpisujesz zwykłym zdaniem:** „jutro 15:00 dentysta”, „co 2 tygodnie podlać kwiaty”, „za 2h pranie”.
 - **Grafik pracy:** wpisany ręcznie, tekstem („1-9 15-22; 10 wolne”) albo odczytany ze zdjęcia. Zdjęcie działa z tabelą na cały miesiąc, w której osoby są w wierszach, a dni w kolumnach. Wieczorem przypomina, na którą masz jutro. Gotowy grafik wyślesz SMS-em, WhatsAppem albo Messengerem.
+- **Praca, szkoła albo własne plany:** wybierasz przy pierwszym uruchomieniu, a nazwy, ikony i powiadomienia się dopasowują.
+- **Plan lekcji:** zdjęcie planu wystarczy, żeby aplikacja odczytała godziny zajęć. Powtarzają się co tydzień do końca roku szkolnego albo innej daty.
 - **Powiadomienia:** dzień wcześniej, w dniu wydarzenia, przed zmianą. Przyciski „Zrobione” i „Przypomnij za 10 min”.
 - **Widżet** na ekran telefonu z następną zmianą i listą przypomnień.
 - **Telefon i komputer mają te same dane.** Łączysz je kodem QR w domowym Wi-Fi. Dla chętnych jest też logowanie GitHubem, wtedy synchronizacja działa wszędzie.
@@ -52,13 +54,17 @@ Ten sam samouczek jest w aplikacji.
 
 ### Aktualizacje
 
-Ustawienia → Aktualizacje → **Sprawdź aktualizację**. Dane i ustawienia zostają.
+1. Ustawienia → Aktualizacje → **Sprawdź aktualizację**.
+2. Gdy jest nowa wersja, zobaczysz jej numer i listę zmian.
+3. **Komputer:** kliknij „Pobierz i zainstaluj”. **Telefon:** dotknij „Pobierz aktualizację”, potem powiadomienia „Aktualizacja pobrana”, pliku „Przypominajka” i „Aktualizuj”.
+
+Dane i ustawienia zostają. Ten sam samouczek jest w aplikacji. Lista wszystkich zmian: [wydania](https://github.com/Frogchian/publiczna-przypominajka-rust/releases).
 
 ### Licencja
 
 Aplikacja jest darmowa. Możesz jej używać i przekazywać instalatory w niezmienionej postaci. Lista użytych bibliotek: [LICENCJE.md](LICENCJE.md).
 
-Znalazłeś błąd albo masz pomysł? Napisz w zakładce [Issues](https://github.com/Frogchian/publiczna-przypominajka-rust/issues).
+Znalazłeś błąd albo masz pomysł? Kliknij „Zgłoś błąd” u góry aplikacji (działa też bez konta) albo napisz w zakładce [Issues](https://github.com/Frogchian/publiczna-przypominajka-rust/issues).
 
 ## English
 
@@ -66,6 +72,8 @@ Reminders and your work schedule on Windows and Android. Free, no ads, no accoun
 
 - **Type a plain sentence:** “tomorrow 3pm dentist”, “every 2 weeks water the plants”, “in 2h laundry”.
 - **Work schedule:** typed in by hand, as text (“1-9 15-22; 10 off”) or read from a photo. Photos work with a table for the whole month, with people in rows and days in columns. In the evening it tells you when you start tomorrow. You can send the finished schedule by text message, WhatsApp or Messenger.
+- **Work, school or your own plans:** you choose on first start, and names, icons and notifications follow.
+- **School timetable:** take a photo and the app reads your class hours. They repeat every week until the end of the school year or another date.
 - **Notifications:** the day before, on the day, before a shift. With “Done” and “Remind in 10 min” buttons.
 - **Home screen widget** with your next shift and a list of reminders.
 - **Same data on your phone and computer.** Link them with a QR code over your home Wi-Fi. You can also sign in with GitHub, and then syncing works everywhere.
@@ -110,10 +118,14 @@ The same guide is in the app.
 
 ### Updates
 
-Settings → Updates → **Check for updates**. Your data and settings stay.
+1. Settings → Updates → **Check for updates**.
+2. If there's a new version, you'll see its number and a list of changes.
+3. **Computer:** click “Download and install”. **Phone:** tap “Download the update”, then the “Update downloaded” notification, the “Przypominajka” file and “Update”.
+
+Your data and settings stay. The same guide is in the app. All changes: [releases](https://github.com/Frogchian/publiczna-przypominajka-rust/releases).
 
 ### Licence
 
 The app is free. You may use it and share the unmodified installers. Libraries used: [LICENCJE.md](LICENCJE.md).
 
-Found a bug or have an idea? Write in [Issues](https://github.com/Frogchian/publiczna-przypominajka-rust/issues).
+Found a bug or have an idea? Click “Report a bug” at the top of the app (no account needed) or write in [Issues](https://github.com/Frogchian/publiczna-przypominajka-rust/issues).
