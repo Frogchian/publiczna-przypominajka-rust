@@ -13,6 +13,7 @@ Przypomnienia i grafik pracy na komputerze z Windows i telefonie z Androidem. Za
 - **Powiadomienia:** dzień wcześniej, w dniu wydarzenia, przed zmianą. Przyciski „Zrobione” i „Przypomnij za 10 min”.
 - **Widżet** na ekran telefonu z następną zmianą i listą przypomnień.
 - **Telefon i komputer mają te same dane.** Łączysz je kodem QR w domowym Wi-Fi. Dla chętnych jest też logowanie GitHubem, wtedy synchronizacja działa wszędzie.
+- **Blokada PIN dla chętnych:** 4 cyfry przy otwieraniu aplikacji. Włączysz ją, zmienisz i wyłączysz w Ustawieniach.
 
 ### Instalacja na komputerze (Windows 10 i 11)
 
@@ -50,7 +51,7 @@ Ten sam samouczek jest w aplikacji.
 - Przypomnienia i grafik są zapisane tylko na Twoich urządzeniach. Aplikacja nie ma własnego serwera, reklam ani śledzenia.
 - Połączenie telefonu z komputerem jest szyfrowane kluczem z kodu QR i nie wychodzi poza sieć domową.
 - Zdjęcia grafiku są czytane na urządzeniu i nigdzie nie są wysyłane. Na Androidzie pomaga w tym biblioteka Google ML Kit. Może ona wysyłać do Google dane techniczne, takie jak model telefonu, wersja systemu i kody błędów ([szczegóły](https://developers.google.com/ml-kit/android-data-disclosure)). Zdjęć ani przypomnień nie wysyła.
-- Poza tym aplikacja łączy się z internetem tylko po to, żeby sprawdzić nową wersję na GitHubie, oraz do synchronizacji, jeśli sam zalogujesz się przez GitHub. Dane trafiają wtedy do tajnego Gista na Twoim koncie. Tajny Gist nie jest nigdzie pokazywany, ale otworzy go każdy, kto zna link, więc go nie udostępniaj.
+- Poza tym aplikacja łączy się z internetem tylko po to, żeby sprawdzić nową wersję na GitHubie, oraz do synchronizacji, jeśli sam zalogujesz się przez GitHub. Przypomnienia, grafik oraz imię i nazwisko w grafiku trafiają wtedy do tajnego Gista na Twoim koncie. Tajny Gist nie jest nigdzie pokazywany, ale otworzy go każdy, kto zna link, więc go nie udostępniaj.
 
 ### Aktualizacje
 
@@ -77,6 +78,7 @@ Reminders and your work schedule on Windows and Android. Free, no ads, no accoun
 - **Notifications:** the day before, on the day, before a shift. With “Done” and “Remind in 10 min” buttons.
 - **Home screen widget** with your next shift and a list of reminders.
 - **Same data on your phone and computer.** Link them with a QR code over your home Wi-Fi. You can also sign in with GitHub, and then syncing works everywhere.
+- **Optional PIN lock:** 4 digits when you open the app. Turn it on, change it or turn it off in Settings.
 
 ### Installing on a computer (Windows 10 and 11)
 
@@ -114,7 +116,7 @@ The same guide is in the app.
 - Your reminders and schedule are stored only on your devices. The app has no server of its own, no ads and no tracking.
 - The link between your phone and computer is encrypted with the key from the QR code and stays in your home network.
 - Schedule photos are read on the device and never sent anywhere. On Android this uses Google's ML Kit library, which may send technical data to Google, such as the phone model, system version and error codes ([details](https://developers.google.com/ml-kit/android-data-disclosure)). It doesn't send photos or reminders.
-- Apart from that, the app goes online only to check for a new version on GitHub, and to sync if you choose to sign in with GitHub. Your data is then kept in a secret Gist on your account. A secret Gist isn't listed anywhere, but anyone who knows its link can open it, so don't share it.
+- Apart from that, the app goes online only to check for a new version on GitHub, and to sync if you choose to sign in with GitHub. Your reminders, schedule and the name used in the schedule are then kept in a secret Gist on your account. A secret Gist isn't listed anywhere, but anyone who knows its link can open it, so don't share it.
 
 ### Updates
 
